@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+landscape.json
+build/
+reports/
+demo-*/
+.env
