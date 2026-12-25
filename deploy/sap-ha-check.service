@@ -1,0 +1,19 @@
+[Unit]
+Description=SAP on AWS high availability checks
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=sapha
+Group=sapha
+WorkingDirectory=/opt/sap-ha-check
+StateDirectory=sap-ha-check
+StateDirectoryMode=0700
+Environment=PATH=/usr/local/bin:/usr/bin:/bin
+ExecStart=/usr/bin/python3 -B /opt/sap-ha-check/runner.py live --config /etc/sap-ha-check/landscape.json --out /var/lib/sap-ha-check
+TimeoutStartSec=260
+NoNewPrivileges=yes
+ProtectSystem=strict
+PrivateTmp=yes
+UMask=0077

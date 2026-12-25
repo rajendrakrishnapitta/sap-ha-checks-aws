@@ -1,0 +1,24 @@
+{
+  "account": "000000000000",
+  "region": "us-east-1",
+  "document": "SapHaCheck-S4Q-v1",
+  "sid": "S4Q",
+  "hana_sid": "HDB",
+  "hana_nr": "00",
+  "ascs_nr": "01",
+  "ers_nr": "02",
+  "replication": "SYNC",
+  "resources": {
+    "hana": "rsc_SAPHana_HDB_HDB00",
+    "ascs": "rsc_sap_S4Q_ASCS01",
+    "ers": "rsc_sap_S4Q_ERS02"
+  },
+  "nodes": [
+    {"host":"db01", "id":"i-00000000000000001", "role":"hana"},
+    {"host":"db02", "id":"i-00000000000000002", "role":"hana"},
+    {"host":"cs01", "id":"i-00000000000000003", "role":"central"},
+    {"host":"cs02", "id":"i-00000000000000004", "role":"central"},
+    {"host":"app01","id":"i-00000000000000005", "role":"pas","nr":"10"},
+    {"host":"app02","id":"i-00000000000000006", "role":"aas","nr":"10"}
+  ]
+}

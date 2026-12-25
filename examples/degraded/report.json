@@ -1,0 +1,153 @@
+{
+  "mode": "degraded",
+  "utc": "2026-12-25T08:16:42+00:00",
+  "sid": "S4Q",
+  "region": "us-east-1",
+  "status": "CRITICAL",
+  "checks": [
+    {
+      "layer": "AWS",
+      "check": "db01",
+      "status": "OK",
+      "detail": "us-east-1a · running · system ok · instance ok · EBS ok"
+    },
+    {
+      "layer": "AWS",
+      "check": "db02",
+      "status": "OK",
+      "detail": "us-east-1b · running · system ok · instance ok · EBS ok"
+    },
+    {
+      "layer": "AWS",
+      "check": "cs01",
+      "status": "OK",
+      "detail": "us-east-1a · running · system ok · instance ok · EBS ok"
+    },
+    {
+      "layer": "AWS",
+      "check": "cs02",
+      "status": "OK",
+      "detail": "us-east-1b · running · system ok · instance ok · EBS ok"
+    },
+    {
+      "layer": "AWS",
+      "check": "app01",
+      "status": "OK",
+      "detail": "us-east-1a · running · system ok · instance ok · EBS ok"
+    },
+    {
+      "layer": "AWS",
+      "check": "app02",
+      "status": "OK",
+      "detail": "us-east-1b · running · system ok · instance ok · EBS ok"
+    },
+    {
+      "layer": "AWS",
+      "check": "HANA placement",
+      "status": "OK",
+      "detail": "us-east-1a, us-east-1b"
+    },
+    {
+      "layer": "AWS",
+      "check": "ASCS / ERS placement",
+      "status": "OK",
+      "detail": "us-east-1a, us-east-1b"
+    },
+    {
+      "layer": "AWS",
+      "check": "PAS / AAS placement",
+      "status": "OK",
+      "detail": "us-east-1a, us-east-1b"
+    },
+    {
+      "layer": "HANA",
+      "check": "db01 cluster",
+      "status": "OK",
+      "detail": "DC db01 · quorum · fencing enabled · resources active"
+    },
+    {
+      "layer": "HANA",
+      "check": "db02 cluster",
+      "status": "OK",
+      "detail": "DC db01 · quorum · fencing enabled · resources active"
+    },
+    {
+      "layer": "HANA",
+      "check": "db01 processes",
+      "status": "OK",
+      "detail": "hdbindexserver, hdbnameserver GREEN"
+    },
+    {
+      "layer": "HANA",
+      "check": "db02 processes",
+      "status": "OK",
+      "detail": "hdbindexserver, hdbnameserver GREEN"
+    },
+    {
+      "layer": "HANA",
+      "check": "Replication roles",
+      "status": "OK",
+      "detail": "db01 PRIMARY, db02 SYNC · expected SYNC on peer"
+    },
+    {
+      "layer": "HANA",
+      "check": "Pacemaker promotion",
+      "status": "OK",
+      "detail": "Expected db01 promoted and db02 unpromoted"
+    },
+    {
+      "layer": "HANA",
+      "check": "System replication",
+      "status": "CRITICAL",
+      "detail": "Site 1 → 2 · overall SYNCING · peer SYNCING · rc 14"
+    },
+    {
+      "layer": "Central services",
+      "check": "cs01 cluster",
+      "status": "OK",
+      "detail": "DC cs01 · quorum · fencing enabled · resources active"
+    },
+    {
+      "layer": "Central services",
+      "check": "cs02 cluster",
+      "status": "OK",
+      "detail": "DC cs01 · quorum · fencing enabled · resources active"
+    },
+    {
+      "layer": "Central services",
+      "check": "ASCS / ERS placement",
+      "status": "OK",
+      "detail": "ASCS on cs01 · ERS on cs02"
+    },
+    {
+      "layer": "Central services",
+      "check": "ASCS on cs01",
+      "status": "OK",
+      "detail": "enq_server, msg_server GREEN"
+    },
+    {
+      "layer": "Central services",
+      "check": "ERS on cs02",
+      "status": "CRITICAL",
+      "detail": "enq_replicator RED"
+    },
+    {
+      "layer": "Application",
+      "check": "PAS · app01",
+      "status": "OK",
+      "detail": "disp+work, gwrd, icman GREEN"
+    },
+    {
+      "layer": "Application",
+      "check": "AAS · app02",
+      "status": "CRITICAL",
+      "detail": "disp+work GRAY"
+    },
+    {
+      "layer": "Application",
+      "check": "Healthy server coverage",
+      "status": "CRITICAL",
+      "detail": "1 confirmed healthy AZ(s) · target 2"
+    }
+  ]
+}

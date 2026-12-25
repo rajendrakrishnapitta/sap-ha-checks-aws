@@ -1,0 +1,11 @@
+[Unit]
+Description=Sample SAP availability every five minutes
+
+[Timer]
+OnBootSec=90s
+OnUnitActiveSec=5min
+AccuracySec=10s
+Unit=sap-ha-check.service
+
+[Install]
+WantedBy=timers.target
